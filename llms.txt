@@ -1,0 +1,34 @@
+# Jonathan Corners (Founder & CEO, Voxell, Inc.)
+
+> Personal architecture and engineering profile for Jonathan Corners (JC), Founder and CEO of Voxell, Inc. (Delaware corporation, NVIDIA Inception member, Northern California). 30+ years of enterprise software and AI architecture; MBA, Six Sigma Black Belt. Systems architect working in domain-driven design, CUDA, Rust, and Go.
+
+## Profile & Entity Links
+
+- [Founder Profile](https://jcorners68.github.io/)
+- [Architecture & Writing](https://jcorners68.github.io/writing/)
+- [About Voxell, Inc.](https://voxell.ai/about/)
+- [GitHub (@JCorners68)](https://github.com/JCorners68)
+- [Voxell, Inc. GitHub (@VoxellInc)](https://github.com/VoxellInc)
+- [Voxell Open Engineering Hub](https://voxellinc.github.io/)
+- [Hugging Face (@jcorners)](https://huggingface.co/jcorners)
+
+## Voxell AI & Deterministic GPU Retrieval (voxell.ai)
+
+- [Voxell AI Platform](https://voxell.ai/)
+- [Trust & Reliability Attestation](https://voxell.ai/trust/)
+- [Deterministic Embeddings in Production](https://voxell.ai/engineering/deterministic-embeddings/)
+- [Ingot Embedding Architecture Notes](https://voxell.ai/engineering/ingot_poured/)
+- [arXiv Scientific Papers Retrieval Benchmark](https://voxell.ai/retrieval/arxiv-papers/)
+- [108-Domain AI Documentation Truth Audit](https://voxell.ai/audit/)
+- [Streamable HTTP MCP Server Directory](https://voxell.ai/mcp/)
+
+## vciy Bitemporal Vulnerability Receipts & VEX (vciy.com)
+
+- [vciy CVE Receipt Index](https://vciy.com/)
+- [Live CISA KEV Catalog](https://vciy.com/kev)
+- [CycloneDX VEX & OpenVEX Audit Gate](https://vciy.com/vex)
+- [Immutable Vulnerability Decision Records (VDR)](https://vciy.com/vdr)
+- [Multi-Authority CVE Conflict Scoreboard](https://vciy.com/scoreboard)
+- [Langflow CVE & KEV Patch Audit](https://vciy.com/compare/langflow-cve-patch-audit)
+- [Ray (ray-project/ray) CVE & KEV Patch Audit](https://vciy.com/compare/ray-project-cve-patch-audit)
+- [LiteLLM & MLflow CVE Patch Audit](https://vciy.com/compare/litellm-mlflow-cve-patch-audit)
