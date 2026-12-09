@@ -146,6 +146,8 @@
             <ul class="link-list">
               <li><a href="https://voxell.ai/about/">About Voxell, Inc. &amp; Leadership</a></li>
               <li><a href="https://voxell.ai/trust/">Voxell Forge Trust &amp; Reliability Attestation</a></li>
+              <li><a href="https://vciy.com/trust">vciy Institutional Trust &amp; Feed Provenance</a> (<a href="https://vciy.com/trust.md">MD</a>)</li>
+              <li><a href="https://voxell.ai/.well-known/security.txt">RFC 9116 Security Disclosure Policy</a></li>
               <li><a href="https://voxellinc.github.io/">Voxell, Inc. Open Engineering Hub</a></li>
             </ul>
           </article>
@@ -168,10 +170,12 @@
             <h3>Bitemporal CVE &amp; OpenVEX Intelligence</h3>
             <p><a href="https://vciy.com/">vciy.com</a> indexes public CVEs with dated multi-authority receipts across assigning CNAs, NIST NVD, CISA KEV, FIRST EPSS, and public proof-of-concept repositories, paired with immutable decision records.</p>
             <ul class="link-list">
+              <li><a href="https://vciy.com/verify">Browser OpenVEX, CycloneDX VEX &amp; SHA-256 Verifier</a> (<a href="https://vciy.com/verify.md">MD</a>)</li>
               <li><a href="https://vciy.com/kev">Live CISA KEV Catalog &amp; Deadlines</a></li>
               <li><a href="https://vciy.com/vex">CycloneDX VEX &amp; OpenVEX CI Audit Gate</a></li>
               <li><a href="https://vciy.com/vdr">Immutable Vulnerability Decision Records (VDR)</a></li>
               <li><a href="https://vciy.com/scoreboard">CNA vs NVD Multi-Authority Conflict Scoreboard</a></li>
+              <li><a href="https://app.vciy.com/feeds/cve/CVE-2021-44228.xml">Per-CVE RFC 4287 Atom Feeds (Log4Shell Example)</a></li>
             </ul>
           </article>
         </div>
@@ -195,6 +199,11 @@
             </thead>
             <tbody>
               <tr>
+                <td><a href="https://vciy.com/compare/ollama-vllm-llama-cpp-cve-audit">Ollama, vLLM &amp; llama.cpp CVE Audit</a></td>
+                <td>Local and cluster inference GGUF parser flaws, deserialization RCEs, and OpenVEX</td>
+                <td><a href="https://vciy.com/compare/ollama-vllm-llama-cpp-cve-audit">vciy.com/compare/ollama-vllm-llama-cpp-cve-audit</a></td>
+              </tr>
+              <tr>
                 <td><a href="https://vciy.com/compare/langflow-cve-patch-audit">Langflow CVE &amp; KEV Patch Audit</a></td>
                 <td>Pre-auth RCEs (<code>CVE-2025-3248</code>, <code>CVE-2025-34291</code>), NVD lag, and OpenVEX CI gates</td>
                 <td><a href="https://vciy.com/compare/langflow-cve-patch-audit">vciy.com/compare/langflow-cve-patch-audit</a></td>
@@ -208,6 +217,16 @@
                 <td><a href="https://vciy.com/compare/litellm-mlflow-cve-patch-audit">LiteLLM &amp; MLflow CVE Patch Audit</a></td>
                 <td>Incomplete LFI fix bypasses (<code>CVE-2024-2928</code>), unanalyzed NVD RCEs, and OpenVEX</td>
                 <td><a href="https://vciy.com/compare/litellm-mlflow-cve-patch-audit">vciy.com/compare/litellm-mlflow-cve-patch-audit</a></td>
+              </tr>
+              <tr>
+                <td><a href="https://vciy.com/compare/smartermail-cve-rce-patch-triage">SmarterMail RCE &amp; KEV Patch Triage</a></td>
+                <td>CISA KEV file-upload RCEs, build-number version boundaries, and remediation deadlines</td>
+                <td><a href="https://vciy.com/compare/smartermail-cve-rce-patch-triage">vciy.com/compare/smartermail-cve-rce-patch-triage</a></td>
+              </tr>
+              <tr>
+                <td><a href="https://vciy.com/compare/octobercms-php-cms-cve-patch-audit">October CMS &amp; PHP CMS Patch Audit</a></td>
+                <td>Template-injection RCEs, auth bypasses, and CNA vs NVD CVSS severity splits</td>
+                <td><a href="https://vciy.com/compare/octobercms-php-cms-cve-patch-audit">vciy.com/compare/octobercms-php-cms-cve-patch-audit</a></td>
               </tr>
               <tr>
                 <td><a href="https://pkg.go.dev/github.com/VoxellInc/cve-conflict-benchmark">github.com/VoxellInc/cve-conflict-benchmark</a></td>
@@ -227,7 +246,7 @@
             </tbody>
           </table>
         </div>
-        <p>Read technical essays and verification notes on <a href="https://jcorners68.github.io/writing/">/writing/</a> and explore open security proof hubs on <a href="https://voxellinc.github.io/security/">voxellinc.github.io/security/</a>.</p>
+        <p>Read technical essays and verification notes on <a href="https://jcorners68.github.io/writing/">/writing/</a>, explore open security proof hubs on <a href="https://voxellinc.github.io/security/">voxellinc.github.io/security/</a>, or inspect production retrieval diagnostics: <a href="https://voxell.ai/errors/pgvector-cannot-have-more-than-2000-dimensions-hnsw-ivfflat/">pgvector 2000d HNSW limit</a>, <a href="https://voxell.ai/errors/mcp-sse-deprecated-streamable-http-401-claude-cursor-codex/">MCP Streamable HTTP 401 migration</a>, <a href="https://voxell.ai/errors/gpu-embedding-nondeterminism-float32-cosine-drift-ci-flaky-tests/">GPU float32 cosine drift</a>, and <a href="https://voxell.ai/errors/rag-contradictory-chunks-stale-policy-version-hallucination/">RAG contradictory chunk mitigation</a>.</p>
       </div>
     </section>
   </main>
