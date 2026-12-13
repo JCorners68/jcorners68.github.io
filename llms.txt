@@ -15,6 +15,9 @@
 
 ## Voxell AI, Deterministic GPU Retrieval & Diagnostics (voxell.ai)
 
+- [Voxell 13-Model Frontier Contradiction & MCP Leaderboard](https://voxell.ai/leaderboard/): 96.4 with Voxell Forge vs 69.6 standalone naive RAG across 13 models from 8 labs, 48.0% context token reduction, 1,040 CC-BY-4.0 SHA-256 receipts.
+- [Client-Side AI Docs, llms.txt & GEO Readiness Checker](https://voxell.ai/tools/agent-readiness-checker/)
+- [Sovrell Page-Pinned Field & Federal Workstation](https://sovrell.com/): <90ms page-pinned answers from OEM manuals, fault tables & FAR/DFARS clauses, powered by Voxell Forge.
 - [Voxell AI Platform](https://voxell.ai/)
 - [Trust & Reliability Attestation](https://voxell.ai/trust/)
 - [Deterministic Embeddings in Production](https://voxell.ai/engineering/deterministic-embeddings/)
@@ -29,6 +32,7 @@
 
 ## vciy Bitemporal Vulnerability Receipts, Trust & Patch Audits (vciy.com)
 
+- [VCIY 13-Model CVE, CISA KEV & OpenVEX Safety Leaderboard](https://vciy.com/leaderboard) ([Markdown](https://vciy.com/leaderboard.md)): 0.0% catastrophic false-clear rate across all 13 frontier models when grounded with VCIY MCP, +52.5 to +95.0 pt lift.
 - [vciy CVE Receipt Index](https://vciy.com/)
 - [Institutional Trust, Security & Feed Provenance](https://vciy.com/trust) ([Markdown](https://vciy.com/trust.md))
 - [Client-Side OpenVEX, CycloneDX VEX & SHA-256 Receipt Verifier](https://vciy.com/verify) ([Markdown](https://vciy.com/verify.md))
