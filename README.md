@@ -1,5 +1,9 @@
 # jcorners68.github.io
 
+[![Voxell AI Docs Truth](https://api.voxell.ai/badge/voxell.ai.svg)](https://voxell.ai/audit/)
+[![OpenVEX Verified](https://app.vciy.com/badge/openvex.svg)](https://vciy.com/verify)
+[![Live CISA KEV](https://app.vciy.com/badge/kev.svg)](https://vciy.com/kev)
+
 Static HTML profile and architecture index for **Jonathan Corners**, Founder & CEO of [Voxell, Inc.](https://voxell.ai/about/).
 
 - **Live site:** [https://jcorners68.github.io/](https://jcorners68.github.io/)
