@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sibling-Handler Vulnerabilities &amp; Incomplete Upstream CVE Fixes | Jonathan Corners</title>
+  <meta name="description" content="Architectural field notes on why point-fix CVE commits leave sibling HTTP and RPC handlers vulnerable, indexing 8 public VCIY advisories (vciy-2026-0001..0006, 0008, 0009).">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://jcorners68.github.io/sibling-handler-advisories/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <meta property="og:site_name" content="Jonathan Corners">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Sibling-Handler Vulnerabilities &amp; Incomplete Upstream CVE Fixes">
+  <meta property="og:description" content="Why point-fix CVE commits leave sibling HTTP and RPC handlers vulnerable, indexing 8 public VCIY advisories.">
+  <meta property="og:url" content="https://jcorners68.github.io/sibling-handler-advisories/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Sibling-Handler Vulnerabilities &amp; Incomplete Upstream CVE Fixes">
+  <meta name="twitter:description" content="Why point-fix CVE commits leave sibling HTTP and RPC handlers vulnerable, indexing 8 public VCIY advisories.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://jcorners68.github.io/sibling-handler-advisories/#article",
+      "headline": "Sibling-Handler Vulnerabilities & Incomplete Upstream CVE Fixes",
+      "url": "https://jcorners68.github.io/sibling-handler-advisories/",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@type": "Person",
+        "@id": "https://jcorners68.github.io/#person",
+        "name": "Jonathan Corners",
+        "url": "https://jcorners68.github.io/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Voxell, Inc.",
+        "url": "https://voxell.ai/"
+      },
+      "mentions": [
+        { "@type": "WebPage", "url": "https://vciy.com/advisories/vciy-2026-0001" },
+        { "@type": "WebPage", "url": "https://vciy.com/advisories/vciy-2026-0002" },
+        { "@type": "WebPage", "url": "https://vciy.com/advisories/vciy-2026-0003" },
+        { "@type": "WebPage", "url": "https://vciy.com/advisories/vciy-2026-0004" },
+        { "@type": "WebPage", "url": "https://vciy.com/advisories/vciy-2026-0005" },
+        { "@type": "WebPage", "url": "https://vciy.com/advisories/vciy-2026-0006" },
+        { "@type": "WebPage", "url": "https://vciy.com/advisories/vciy-2026-0008" },
+        { "@type": "WebPage", "url": "https://vciy.com/advisories/vciy-2026-0009" }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="https://jcorners68.github.io/">
+        <span class="brand-mark" aria-hidden="true">JC</span>
+        <span>Jonathan Corners</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="https://jcorners68.github.io/">Profile</a></li>
+          <li><a href="https://jcorners68.github.io/writing/">Writing</a></li>
+          <li><a href="https://jcorners68.github.io/cve-safety-leaderboard/">CVE Leaderboard</a></li>
+          <li><a href="https://jcorners68.github.io/sibling-handler-advisories/" aria-current="page">CVE Advisories</a></li>
+          <li><a href="https://jcorners68.github.io/kev-patch-audit-guides/">KEV Audits</a></li>
+          <li><a href="https://vciy.com/">vciy.com</a></li>
+          <li><a href="https://voxell.ai/">voxell.ai</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Patch Verification Architecture</span>
+        <h1>Sibling-Handler Vulnerabilities &amp; Incomplete Upstream CVE Fixes</h1>
+        <p class="lead">
+          When an application enforces authorization, path canonicalization, or SSRF egress filtering inside individual HTTP or RPC controllers instead of a domain boundary, upstream maintainers routinely patch the single endpoint named in a bug report while leaving sibling handlers exposed. Below are the 8 public upstream patch verification advisories published on <a href="https://vciy.com/advisories">vciy.com/advisories</a> (<a href="https://vciy.com/">vciy.com</a> / <a href="https://app.vciy.com/">app.vciy.com</a>).
+        </p>
+      </div>
+    </section>
+
+    <section id="advisories">
+      <div class="container">
+        <h2>Eight Public Sibling-Handler &amp; Incomplete-Fix Case Studies</h2>
+        <div class="grid">
+          <article class="card">
+            <span class="pill">vciy-2026-0001 &middot; CWE-22</span>
+            <h3><a href="https://vciy.com/advisories/vciy-2026-0001">orhun/rustypaste (CVE-2026-90774)</a></h3>
+            <p>Incomplete path traversal fix for <code>CVE-2026-90774</code> and unguarded sibling path traversal route in <code>rustypaste</code>.</p>
+          </article>
+
+          <article class="card">
+            <span class="pill">vciy-2026-0002 &middot; CWE-639</span>
+            <h3><a href="https://vciy.com/advisories/vciy-2026-0002">OS4ED/openSIS-Classic (CVE-2026-91107)</a></h3>
+            <p>Incomplete fix for <code>CVE-2026-91107</code> leaving residual authorization logic defects across staff routes (<a href="https://vciy.com/compare/opensis-cve-patch-audit">patch audit</a>).</p>
+          </article>
+
+          <article class="card">
+            <span class="pill">vciy-2026-0003 &middot; CWE-862</span>
+            <h3><a href="https://vciy.com/advisories/vciy-2026-0003">openimsdk/open-im-server (CVE-2026-69115)</a></h3>
+            <p>Incomplete fix for <code>CVE-2026-69115</code> omitting <code>authverify.CheckAccess</code> and <code>CheckAdmin</code> on sibling RPC handlers.</p>
+          </article>
+
+          <article class="card">
+            <span class="pill">vciy-2026-0004 &middot; CWE-306</span>
+            <h3><a href="https://vciy.com/advisories/vciy-2026-0004">ccfos/nightingale (CVE-2026-58167)</a></h3>
+            <p>Unauthenticated OpenSearch proxy routes and dashboard annotation endpoints exposed under anonymous access configuration.</p>
+          </article>
+
+          <article class="card">
+            <span class="pill">vciy-2026-0005 &middot; CWE-639</span>
+            <h3><a href="https://vciy.com/advisories/vciy-2026-0005">modoboa/modoboa (CVE-2026-56780)</a></h3>
+            <p>Incomplete fix for <code>CVE-2026-56780</code> with missing object-level permission checks on custom POST actions (<a href="https://vciy.com/compare/modoboa-cve-patch-audit">patch audit</a>).</p>
+          </article>
+
+          <article class="card">
+            <span class="pill">vciy-2026-0006 &middot; CWE-862</span>
+            <h3><a href="https://vciy.com/advisories/vciy-2026-0006">1Panel-dev/CordysCRM (CVE-2026-108692)</a></h3>
+            <p>Incomplete fix for <code>CVE-2026-108692</code> omitting permission and tenant-scope guards in sibling field source handlers.</p>
+          </article>
+
+          <article class="card">
+            <span class="pill">vciy-2026-0008 &middot; CWE-918</span>
+            <h3><a href="https://vciy.com/advisories/vciy-2026-0008">mhdzumair/mediaflow-proxy (CVE-2026-100391)</a></h3>
+            <p>Incomplete SSRF fix for <code>CVE-2026-100391</code> missing internal-address validation across HTTP proxy endpoints.</p>
+          </article>
+
+          <article class="card">
+            <span class="pill">vciy-2026-0009 &middot; CWE-434</span>
+            <h3><a href="https://vciy.com/advisories/vciy-2026-0009">givanz/Vvveb (CVE-2026-41934)</a></h3>
+            <p>Incomplete fix for <code>CVE-2026-41934</code> allowing template extension and executable-content filter bypass in the code editor.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="governance">
+      <div class="container">
+        <h2>From Commit Verification to Hash-Chained Decision Records</h2>
+        <p class="section-intro">
+          Every upstream patch audit feeds directly into VCIY's verification and compliance workflow:
+        </p>
+        <ul class="link-list">
+          <li><a href="https://vciy.com/compare/trivy-grype-scanner-noise-vs-vesper">Trivy &amp; Grype Scanner Noise vs Vesper Receipt-Backed Rebuttals</a></li>
+          <li><a href="https://vciy.com/verify">Browser OpenVEX, CycloneDX VEX &amp; SHA-256 Receipt Verifier</a> &middot; <a href="https://vciy.com/vex">OpenVEX Generator</a> &middot; <a href="https://vciy.com/vdr">Vulnerability Decision Records</a></li>
+          <li><a href="https://vciy.com/leaderboard">13-Model CVE &amp; OpenVEX Safety Leaderboard</a> &middot; <a href="https://vciy.com/mcp">VCIY Streamable HTTP MCP</a> &middot; <a href="https://vciy.com/trust">VCIY Trust &amp; Provenance</a></li>
+          <li><a href="https://vciy.com/kev/this-week">Added to CISA KEV This Week</a> &middot; <a href="https://vciy.com/disagreements">Weekly CVE Disagreements</a> &middot; <a href="https://vciy.com/scoreboard">CNA vs NVD Scoreboard</a></li>
+          <li><a href="https://vciy.com/vendor/cisco">Cisco KEV Hub</a> (<a href="https://vciy.com/compare/cisco-kev-patch-audit">Cisco Patch Audit</a>) &middot; <a href="https://vciy.com/vendor/fortinet">Fortinet KEV Hub</a> (<a href="https://vciy.com/compare/fortinet-kev-patch-triage">Fortinet Patch Triage</a>)</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Jonathan Corners</h4>
+          <ul>
+            <li><a href="https://jcorners68.github.io/">Founder Profile</a></li>
+            <li><a href="https://jcorners68.github.io/cve-safety-leaderboard/">CVE Safety Leaderboard Notes</a></li>
+            <li><a href="https://jcorners68.github.io/kev-patch-audit-guides/">KEV Patch Audit Notes</a></li>
+            <li><a href="https://voxellinc.github.io/sibling-handler-advisories/">Voxell Advisory Index</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>VCIY Advisories</h4>
+          <ul>
+            <li><a href="https://vciy.com/advisories">vciy.com/advisories</a></li>
+            <li><a href="https://vciy.com/cna">Disclosure &amp; CNA Policy</a></li>
+            <li><a href="https://vciy.com/trust">Trust &amp; Provenance</a></li>
+            <li><a href="https://vciy.com/verify">Receipt Verifier</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Voxell AI</h4>
+          <ul>
+            <li><a href="https://voxell.ai/">voxell.ai</a></li>
+            <li><a href="https://voxell.ai/security/">Security &amp; Trust</a></li>
+            <li><a href="https://voxell.ai/about/">About Voxell, Inc.</a></li>
+          </ul>
+        </div>
+      </div>
+      <p>Jonathan Corners, Founder &amp; CEO of <a href="https://voxell.ai/">Voxell, Inc.</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bitemporal CISA KEV Triage &amp; Appliance Version Precedence | Jonathan Corners</title>
+  <meta name="description" content="Jonathan Corners on deterministic version-train triage for Cisco and Fortinet KEV vulnerabilities, weekly authority disagreements, and OpenVEX audit receipts.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://jcorners68.github.io/kev-patch-audit-guides/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <meta property="og:site_name" content="Jonathan Corners">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Bitemporal CISA KEV Triage &amp; Appliance Version Precedence">
+  <meta property="og:description" content="Deterministic version-train triage for Cisco and Fortinet KEV vulnerabilities, weekly authority disagreements, and OpenVEX audit receipts.">
+  <meta property="og:url" content="https://jcorners68.github.io/kev-patch-audit-guides/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Bitemporal CISA KEV Triage &amp; Appliance Version Precedence">
+  <meta name="twitter:description" content="Deterministic version-train triage for Cisco and Fortinet KEV vulnerabilities, weekly authority disagreements, and OpenVEX audit receipts.">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "@id": "https://jcorners68.github.io/kev-patch-audit-guides/#article",
+      "headline": "Bitemporal CISA KEV Triage & Appliance Version Precedence",
+      "url": "https://jcorners68.github.io/kev-patch-audit-guides/",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "author": {
+        "@type": "Person",
+        "@id": "https://jcorners68.github.io/#person",
+        "name": "Jonathan Corners",
+        "url": "https://jcorners68.github.io/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Voxell, Inc.",
+        "url": "https://voxell.ai/"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="https://jcorners68.github.io/">
+        <span class="brand-mark" aria-hidden="true">JC</span>
+        <span>Jonathan Corners</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="https://jcorners68.github.io/">Profile</a></li>
+          <li><a href="https://jcorners68.github.io/writing/">Writing</a></li>
+          <li><a href="https://jcorners68.github.io/cve-safety-leaderboard/">CVE Leaderboard</a></li>
+          <li><a href="https://jcorners68.github.io/sibling-handler-advisories/">CVE Advisories</a></li>
+          <li><a href="https://jcorners68.github.io/kev-patch-audit-guides/" aria-current="page">KEV Audits</a></li>
+          <li><a href="https://vciy.com/">vciy.com</a></li>
+          <li><a href="https://voxell.ai/">voxell.ai</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="eyebrow">Enterprise Remediation Architecture</span>
+        <h1>Bitemporal CISA KEV Triage, Authority Splits &amp; Appliance Version Precedence</h1>
+        <p class="lead">
+          Security operations teams managing hybrid container and perimeter estates face a structural data problem: multi-branch firmware trains (Cisco IOS XE, FTD/FMC, ISE; Fortinet FortiOS and FortiManager) cannot be audited with naive semver string comparisons, while container scanners flood CI pipelines with unexploited transitive CVEs. <a href="https://vciy.com/">vciy.com</a> and the <a href="https://app.vciy.com/">VCIY Evidence Console</a> model deterministic version precedence and dated authority receipts.
+        </p>
+      </div>
+    </section>
+
+    <section id="precedence-model">
+      <div class="container">
+        <h2>Four-Rung Remediation Precedence</h2>
+        <div class="grid">
+          <article class="card">
+            <span class="pill">Rung 1 &middot; Active Exploitation</span>
+            <h3>CISA KEV Weekly Deadlines</h3>
+            <p>Active exploitation overrides CVSS base-score sorting. Start every weekly review at <a href="https://vciy.com/kev/this-week">Added to CISA KEV This Week</a> and <a href="https://vciy.com/kev">vciy.com/kev</a>, cross-checking <a href="https://vciy.com/advisories">upstream patch advisories</a> before closing tickets.</p>
+          </article>
+
+          <article class="card">
+            <span class="pill">Rung 2 &middot; Authority Splits</span>
+            <h3>CNA vs NVD Conflict Resolution</h3>
+            <p>When NIST NVD lags behind assigning CNAs or publishes conflicting CVSS vectors, inspect dated source snapshots on <a href="https://vciy.com/disagreements">Weekly Multi-Authority CVE Disagreements</a> and the <a href="https://vciy.com/scoreboard">CNA vs NVD Scoreboard</a>.</p>
+          </article>
+
+          <article class="card">
+            <span class="pill">Rung 3 &middot; Perimeter Trains</span>
+            <h3>Cisco &amp; Fortinet Branch Audits</h3>
+            <p>Verify exact fixed maintenance releases across appliance branches using <a href="https://vciy.com/vendor/cisco">Cisco Vulnerabilities &amp; KEV Deadlines</a> (<a href="https://vciy.com/compare/cisco-kev-patch-audit">Cisco KEV Patch Audit</a>) and <a href="https://vciy.com/vendor/fortinet">Fortinet Vulnerabilities &amp; KEV Deadlines</a> (<a href="https://vciy.com/compare/fortinet-kev-patch-triage">Fortinet KEV Patch Triage</a>).</p>
+          </article>
+
+          <article class="card">
+            <span class="pill">Rung 4 &middot; Auditable VEX</span>
+            <h3>Scanner Noise Rebuttals &amp; VDRs</h3>
+            <p>Replace manual spreadsheets with <a href="https://vciy.com/compare/trivy-grype-scanner-noise-vs-vesper">Trivy &amp; Grype vs Vesper rebuttals</a>, <a href="https://vciy.com/vex">OpenVEX &amp; CycloneDX gates</a>, client-side verification at <a href="https://vciy.com/verify">vciy.com/verify</a>, and hash-chained <a href="https://vciy.com/vdr">Vulnerability Decision Records</a>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="agent-automation">
+      <div class="container">
+        <h2>Automating KEV &amp; OpenVEX Checks Over Streamable HTTP MCP</h2>
+        <p class="section-intro">
+          Connect coding and security agents directly to <a href="https://vciy.com/mcp">VCIY Streamable HTTP MCP</a> (benchmarked on the <a href="https://vciy.com/leaderboard">13-Model CVE &amp; OpenVEX Safety Leaderboard</a> and attested on <a href="https://vciy.com/trust">vciy.com/trust</a>), alongside documentation grounding on <a href="https://voxell.ai/forge/guides/stop-mcp-context-window-burn-claude-cursor/">Voxell Forge HTTP MCP</a>.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Jonathan Corners</h4>
+          <ul>
+            <li><a href="https://jcorners68.github.io/">Founder Profile</a></li>
+            <li><a href="https://jcorners68.github.io/cve-safety-leaderboard/">CVE Safety Leaderboard Notes</a></li>
+            <li><a href="https://jcorners68.github.io/sibling-handler-advisories/">Sibling-Handler Advisories</a></li>
+            <li><a href="https://voxellinc.github.io/kev-patch-audit-guides/">Voxell KEV Audit Guide</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>VCIY Hubs</h4>
+          <ul>
+            <li><a href="https://vciy.com/">vciy.com</a> &middot; <a href="https://app.vciy.com/">app.vciy.com</a></li>
+            <li><a href="https://vciy.com/kev/this-week">KEV This Week</a> &middot; <a href="https://vciy.com/disagreements">Disagreements</a></li>
+            <li><a href="https://vciy.com/vendor/cisco">Cisco Hub</a> &middot; <a href="https://vciy.com/vendor/fortinet">Fortinet Hub</a></li>
+            <li><a href="https://vciy.com/verify">Verifier</a> &middot; <a href="https://vciy.com/trust">Trust</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Voxell AI</h4>
+          <ul>
+            <li><a href="https://voxell.ai/">voxell.ai</a></li>
+            <li><a href="https://voxell.ai/compare/forgegui-vs-voxell-forge-mcp/">forgegui vs Voxell Forge MCP</a></li>
+            <li><a href="https://voxell.ai/about/">About Voxell, Inc.</a></li>
+          </ul>
+        </div>
+      </div>
+      <p>Jonathan Corners, Founder &amp; CEO of <a href="https://voxell.ai/">Voxell, Inc.</a></p>
+    </div>
+  </footer>
+</body>
+</html>

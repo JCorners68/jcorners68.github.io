@@ -106,12 +106,13 @@
       <nav aria-label="Primary navigation">
         <ul class="nav-links">
           <li><a href="https://jcorners68.github.io/" aria-current="page">Profile</a></li>
-          <li><a href="https://jcorners68.github.io/writing/">Architecture &amp; Writing</a></li>
-          <li><a href="https://voxellinc.github.io/">Voxell OSS Hub</a></li>
+          <li><a href="https://jcorners68.github.io/writing/">Writing</a></li>
+          <li><a href="https://jcorners68.github.io/cve-safety-leaderboard/">CVE Leaderboard</a></li>
+          <li><a href="https://jcorners68.github.io/sibling-handler-advisories/">CVE Advisories</a></li>
+          <li><a href="https://jcorners68.github.io/kev-patch-audit-guides/">KEV Audits</a></li>
+          <li><a href="https://voxellinc.github.io/">Voxell OSS</a></li>
           <li><a href="https://voxell.ai/">voxell.ai</a></li>
           <li><a href="https://vciy.com/">vciy.com</a></li>
-          <li><a href="https://sovrell.com/">sovrell.com</a></li>
-          <li><a href="https://github.com/JCorners68">GitHub</a></li>
         </ul>
       </nav>
     </div>
@@ -224,14 +225,14 @@
           <article class="card">
             <span class="pill">vciy &middot; vciy.com</span>
             <h3>Bitemporal CVE &amp; OpenVEX Intelligence</h3>
-            <p><a href="https://vciy.com/">vciy.com</a> indexes public CVEs with dated multi-authority receipts across assigning CNAs, NIST NVD, CISA KEV, FIRST EPSS, and public proof-of-concept repositories, paired with immutable decision records.</p>
+            <p><a href="https://vciy.com/">vciy.com</a> and the <a href="https://app.vciy.com/">VCIY Evidence Console</a> index public CVEs with dated multi-authority receipts across assigning CNAs, NIST NVD, CISA KEV, FIRST EPSS, and upstream repositories, paired with immutable decision records.</p>
             <ul class="link-list">
               <li><a href="https://vciy.com/verify">Browser OpenVEX, CycloneDX VEX &amp; SHA-256 Verifier</a> (<a href="https://vciy.com/verify.md">MD</a>)</li>
-              <li><a href="https://vciy.com/kev">Live CISA KEV Catalog &amp; Deadlines</a></li>
-              <li><a href="https://vciy.com/vex">CycloneDX VEX &amp; OpenVEX CI Audit Gate</a></li>
-              <li><a href="https://vciy.com/vdr">Immutable Vulnerability Decision Records (VDR)</a></li>
+              <li><a href="https://vciy.com/kev/this-week">Added to CISA KEV This Week</a> &middot; <a href="https://vciy.com/kev">KEV Catalog</a></li>
+              <li><a href="https://vciy.com/disagreements">Weekly Multi-Authority CVE Disagreements</a></li>
+              <li><a href="https://vciy.com/advisories">Upstream CVE Patch Advisories</a> (<a href="https://jcorners68.github.io/sibling-handler-advisories/">8 Public Advisories</a>)</li>
+              <li><a href="https://vciy.com/vex">CycloneDX VEX &amp; OpenVEX CI Audit Gate</a> &middot; <a href="https://vciy.com/vdr">VDRs</a></li>
               <li><a href="https://vciy.com/scoreboard">CNA vs NVD Multi-Authority Conflict Scoreboard</a></li>
-              <li><a href="https://app.vciy.com/feeds/cve/CVE-2021-44228.xml">Per-CVE RFC 4287 Atom Feeds (Log4Shell Example)</a></li>
             </ul>
           </article>
         </div>
@@ -254,6 +255,21 @@
               </tr>
             </thead>
             <tbody>
+              <tr>
+                <td><a href="https://vciy.com/compare/trivy-grype-scanner-noise-vs-vesper">Trivy &amp; Grype vs Vesper</a></td>
+                <td>Receipt-backed scanner noise reduction, OpenVEX v0.2.0 suppressions, and SHA-256 VDRs</td>
+                <td><a href="https://vciy.com/compare/trivy-grype-scanner-noise-vs-vesper">vciy.com/compare/trivy-grype-scanner-noise-vs-vesper</a></td>
+              </tr>
+              <tr>
+                <td><a href="https://vciy.com/vendor/cisco">Cisco KEV &amp; Patch Boundary Hub</a></td>
+                <td>Firepower (FTD/FMC), ISE, IMC, and IOS XE active exploitation deadlines and fixed trains</td>
+                <td><a href="https://vciy.com/vendor/cisco">vciy.com/vendor/cisco</a> &middot; <a href="https://vciy.com/compare/cisco-kev-patch-audit">Cisco KEV Patch Audit</a></td>
+              </tr>
+              <tr>
+                <td><a href="https://vciy.com/vendor/fortinet">Fortinet KEV &amp; Patch Boundary Hub</a></td>
+                <td>FortiOS and FortiManager deterministic version boundaries and KEV triage receipts</td>
+                <td><a href="https://vciy.com/vendor/fortinet">vciy.com/vendor/fortinet</a> &middot; <a href="https://vciy.com/compare/fortinet-kev-patch-triage">Fortinet KEV Patch Triage</a></td>
+              </tr>
               <tr>
                 <td><a href="https://vciy.com/compare/ollama-vllm-llama-cpp-cve-audit">Ollama, vLLM &amp; llama.cpp CVE Audit</a></td>
                 <td>Local and cluster inference GGUF parser flaws, deserialization RCEs, and OpenVEX</td>
@@ -315,9 +331,11 @@
           <ul>
             <li><a href="https://jcorners68.github.io/">Founder Profile</a></li>
             <li><a href="https://jcorners68.github.io/writing/">Architecture &amp; Writing</a></li>
+            <li><a href="https://jcorners68.github.io/cve-safety-leaderboard/">Deterministic Fact Plane &amp; CVE Leaderboard</a></li>
+            <li><a href="https://jcorners68.github.io/sibling-handler-advisories/">Sibling-Handler CVE Patch Notes</a></li>
+            <li><a href="https://jcorners68.github.io/kev-patch-audit-guides/">Bitemporal KEV &amp; Fleet Patch Notes</a></li>
             <li><a href="https://voxell.ai/about/">About Voxell, Inc.</a></li>
             <li><a href="https://github.com/JCorners68">GitHub (@JCorners68)</a></li>
-            <li><a href="https://huggingface.co/jcorners">Hugging Face (@jcorners)</a></li>
           </ul>
         </div>
         <div>

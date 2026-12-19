@@ -6,6 +6,9 @@
 
 - [Founder Profile](https://jcorners68.github.io/)
 - [Architecture & Writing](https://jcorners68.github.io/writing/)
+- [Deterministic Fact Plane & CVE Safety Leaderboard Notes](https://jcorners68.github.io/cve-safety-leaderboard/)
+- [Sibling-Handler Vulnerabilities & Incomplete CVE Fix Notes](https://jcorners68.github.io/sibling-handler-advisories/)
+- [Bitemporal CISA KEV & Appliance Version Precedence Notes](https://jcorners68.github.io/kev-patch-audit-guides/)
 - [About Voxell, Inc.](https://voxell.ai/about/)
 - [Voxell RFC 9116 Security Policy](https://voxell.ai/.well-known/security.txt)
 - [GitHub (@JCorners68)](https://github.com/JCorners68)
